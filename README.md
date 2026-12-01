@@ -1,17 +1,36 @@
-# Quartz v5
+# LLM Research Wiki
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+A public research wiki and digital garden for connected notes on large language
+models, intelligence, AI alignment, consciousness, program synthesis, and
+related ideas.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+**[Browse the published wiki](https://aknn.github.io/wiki/)**
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+The wiki turns readings and research notes into a browsable graph: concept pages
+capture recurring ideas, people pages track researchers and thinkers, and theme
+pages connect notes across sources. Notes are expected to evolve as the research
+develops.
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+## Where to start
 
-## Sponsors
+- [Research Wiki Index](content/index.md) — the main map of documents, concepts, people, and themes
+- [`content/`](content/) — all published notes
+- [`content/concepts/`](content/concepts/) — definitions and explanations of recurring concepts
+- [`content/people/`](content/people/) — profiles of researchers and thinkers
+- [`content/themes/`](content/themes/) — topic-level syntheses
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+On the published site, use search, backlinks, and the graph view to follow
+connections between notes.
+
+## Local development
+
+The site is generated with [Quartz](https://quartz.jzhao.xyz/). With Node.js and
+npm installed:
+
+```sh
+npm ci
+npx quartz build --serve
+```
+
+Changes pushed to `main` are built and published to GitHub Pages by the
+[deployment workflow](.github/workflows/deploy.yml).
